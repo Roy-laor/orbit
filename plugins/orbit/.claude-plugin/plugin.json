@@ -1,0 +1,8 @@
+{
+  "name": "orbit",
+  "version": "0.1.0",
+  "description": "Orbit maps who you know from your own exports and connectors (Gmail, Google Calendar, LinkedIn, Google and Apple contacts, WhatsApp, Instagram, Facebook). A private dashboard shows proximity scores with the evidence behind each one, lets you correct people and tags, shares a filtered list with small groups through a private Google Drive folder, and searches what your groups shared to find introductions. Everything runs in your own Claude workspace.",
+  "author": { "name": "Orbit" },
+  "license": "MIT",
+  "keywords": ["network", "relationships", "contacts", "crm", "introductions", "gmail", "calendar", "linkedin", "privacy"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "orbit",
+  "metadata": {
+    "description": "Orbit: a private map of who you know, built from your own exports and connectors, with small-group sharing and introductions."
+  },
+  "owner": { "name": "Orbit" },
+  "plugins": [
+    {
+      "name": "orbit",
+      "version": "0.1.0",
+      "source": "./plugins/orbit",
+      "description": "Map your network from Gmail, Google Calendar, LinkedIn, contacts and chat exports; see why each relationship scores as it does; share a filtered list with a small group through Google Drive; find who can introduce you.",
+      "category": "productivity",
+      "tags": ["network", "relationships", "contacts", "introductions", "privacy"]
+    }
+  ]
+}

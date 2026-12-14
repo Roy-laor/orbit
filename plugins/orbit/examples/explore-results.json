@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Who can introduce me to a cybersecurity CEO?",
+    "criteria": {
+      "text": "cybersecurity CEO",
+      "titles": [
+        "CEO"
+      ],
+      "industries": [
+        "Cybersecurity"
+      ]
+    },
+    "results": [
+      {
+        "n": "Dan Okafor",
+        "co": "Ironleaf Security",
+        "met": [
+          "CEO",
+          "Cybersecurity"
+        ],
+        "missing": [],
+        "paths": [
+          {
+            "via": "Theo Grant",
+            "group": "Friends",
+            "s": 71
+          }
+        ],
+        "direct": {
+          "sure": true,
+          "s": null
+        },
+        "intro": "Hi Theo,\n\nWould you be comfortable introducing me to Dan Okafor at Ironleaf Security? Happy to send a short note you can forward, and no pressure if it isn't a good fit.\n\nThanks,\nMaya"
+      }
+    ]
+  },
+  {
+    "question": "Who in my Orbit works in GovTech sales?",
+    "criteria": {
+      "text": "govtech sales",
+      "roles": [
+        "Sales"
+      ],
+      "industries": [
+        "GovTech"
+      ]
+    },
+    "results": [
+      {
+        "n": "Nina Duarte",
+        "co": "CivicGrid",
+        "met": [
+          "Sales",
+          "GovTech"
+        ],
+        "missing": [],
+        "paths": [
+          {
+            "via": "Theo Grant",
+            "group": "Friends",
+            "s": 81
+          }
+        ],
+        "direct": {
+          "sure": true,
+          "s": null
+        },
+        "intro": "Hi Theo,\n\nWould you be comfortable introducing me to Nina Duarte at CivicGrid? Happy to send a short note you can forward, and no pressure if it isn't a good fit.\n\nThanks,\nMaya"
+      }
+    ]
+  },
+  {
+    "question": "Who do I know in private equity?",
+    "criteria": {
+      "text": "private equity",
+      "industries": [
+        "Private Equity"
+      ]
+    },
+    "results": []
+  }
+]

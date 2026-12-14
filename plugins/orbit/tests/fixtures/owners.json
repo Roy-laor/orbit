@@ -1,0 +1,15 @@
+{
+  "today": "2026-12-14",
+  "maya": {
+    "name": "Maya Rivers",
+    "email": "maya@orbit-demo.test"
+  },
+  "theo": {
+    "name": "Theo Grant",
+    "email": "theo@orbit-demo.test"
+  },
+  "lena": {
+    "name": "Lena Park",
+    "email": "lena@orbit-demo.test"
+  }
+}

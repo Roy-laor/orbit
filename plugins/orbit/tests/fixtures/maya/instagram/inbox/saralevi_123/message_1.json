@@ -1,0 +1,102 @@
+{
+ "participants": [
+  {
+   "name": "Sara Levi"
+  },
+  {
+   "name": "Maya Rivers"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1795543200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1795543500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1793383200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1791223200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1791223500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1789063200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1786903200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1786903500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1784743200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1782583200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1782583500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1780423200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1778263200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1778263500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1776103200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1773943200000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Maya Rivers",
+   "timestamp_ms": 1773943500000,
+   "content": "synthetic"
+  },
+  {
+   "sender_name": "Sara Levi",
+   "timestamp_ms": 1771783200000,
+   "content": "synthetic"
+  }
+ ]
+}
